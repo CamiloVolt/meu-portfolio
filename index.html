@@ -150,10 +150,12 @@
                 transform: translateY(0px);
                 filter: drop-shadow(0 0 15px rgba(37, 99, 235, 0.3));
             }
+
             50% {
                 transform: translateY(-20px);
                 filter: drop-shadow(0 20px 40px rgba(250, 204, 21, 0.7));
             }
+
             100% {
                 transform: translateY(0px);
                 filter: drop-shadow(0 0 15px rgba(37, 99, 235, 0.3));
@@ -177,6 +179,7 @@
 
         .hero h1 {
             font-size: 4.5rem;
+
             font-weight: 800;
             margin-bottom: 20px;
             background: linear-gradient(to right, var(--text-main), var(--accent-yellow));
@@ -411,16 +414,18 @@
             letter-spacing: 1px;
             font-weight: 600;
         }
-        
+
         @media (max-width: 992px) {
             .about-container {
                 flex-direction: column;
                 padding: 30px;
                 text-align: center;
             }
+
             .about-content .section-title {
                 text-align: center !important;
             }
+
             .about-stats {
                 justify-content: center;
             }
@@ -436,7 +441,7 @@
             width: 100%;
             justify-content: center;
         }
-        
+
         .btn-setup:hover {
             transform: translateY(-3px);
             box-shadow: 0 6px 20px rgba(250, 204, 21, 0.5);
@@ -580,6 +585,7 @@
             .pricing-card.popular {
                 transform: scale(1);
             }
+
             .pricing-card.popular:hover {
                 transform: translateY(-10px);
             }
@@ -695,7 +701,7 @@
 
         .testimonial-card:hover {
             border-color: rgba(250, 204, 21, 0.3);
-            box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
             transform: translateY(-5px);
         }
 
@@ -734,7 +740,7 @@
             font-size: 1.2rem;
             color: white;
             flex-shrink: 0;
-            border: 2px solid rgba(255,255,255,0.1);
+            border: 2px solid rgba(255, 255, 255, 0.1);
         }
 
         .client-name {
@@ -906,6 +912,10 @@
         }
 
         @media (max-width: 768px) {
+            .hero {
+                padding-top: 240px;
+            }
+
             .hero h1 {
                 font-size: 2.8rem;
                 white-space: nowrap;
@@ -948,8 +958,7 @@
 
     <header>
         <a href="#" class="logo">
-            <img src="./logo.png" alt="Logo Pantera Camilo Volt"
-                class="logo-img">
+            <img src="./logo.png" alt="Logo Pantera Camilo Volt" class="logo-img">
         </a>
         <nav>
             <ul>
@@ -968,9 +977,12 @@
                         align-items: center;
                         transition: all 0.3s ease !important;
                     }
+
                     .nav-instagram::after {
-                        display: none !important; /* Esconde a linha inferior do menu normal */
+                        display: none !important;
+                        /* Esconde a linha inferior do menu normal */
                     }
+
                     .nav-instagram:hover {
                         color: #fde047 !important;
                         text-shadow: 0 0 15px rgba(250, 204, 21, 0.9);
@@ -978,7 +990,8 @@
                     }
                 </style>
                 <li>
-                    <a href="https://instagram.com/eu.camilovolt" target="_blank" class="nav-instagram" aria-label="Instagram de Eduardo Camilo Volt" title="Acesse meu Instagram">
+                    <a href="https://instagram.com/eu.camilovolt" target="_blank" class="nav-instagram"
+                        aria-label="Instagram de Eduardo Camilo Volt" title="Acesse meu Instagram">
                         <i class="fab fa-instagram"></i>
                     </a>
                 </li>
@@ -1006,7 +1019,12 @@
             </div>
             <div class="about-content">
                 <h2 class="section-title" style="text-align: left; margin-bottom: 30px;">Sobre Mim</h2>
-                <p class="about-text">Tenho 34 anos, sou apaixonado por tecnologia e criação. Dedico minha vida a transformar ideias em resultados reais usando o poder da Inteligência Artificial. Crio sites, logos e comerciais, ensino empresários a usar IA nos negócios e monto setups profissionais focados em quem deseja começar a gravar conteúdo ou trabalhar em alto nível. Se você está dando os primeiros passos na criação de conteúdo, é só dar uma olhada na minha lista de produtos selecionados! Sou fanático por inovação e entrego cada projeto com dedicação total.</p>
+                <p class="about-text">Tenho 34 anos, sou apaixonado por tecnologia e criação. Dedico minha vida a
+                    transformar ideias em resultados reais usando o poder da Inteligência Artificial. Crio sites, logos
+                    e comerciais, ensino empresários a usar IA nos negócios e monto setups profissionais focados em quem
+                    deseja começar a gravar conteúdo ou trabalhar em alto nível. Se você está dando os primeiros passos
+                    na criação de conteúdo, é só dar uma olhada na minha lista de produtos selecionados! Sou fanático
+                    por inovação e entrego cada projeto com dedicação total.</p>
                 <div class="about-stats">
                     <div class="stat-item">
                         <span class="stat-number">50+</span>
@@ -1047,8 +1065,11 @@
             <div class="service-card">
                 <i class="fas fa-gamepad service-icon"></i>
                 <h3 class="service-title">Setup Gamer & Workstation</h3>
-                <p class="service-desc">Monte seu estúdio de criação de conteúdo com os melhores produtos selecionados por mim. Performance, estética e qualidade para quem quer começar a criar conteúdo ou trabalhar em alto nível.</p>
-                <a href="https://camilovolt.github.io/CamiloVolt/" target="_blank" class="btn btn-setup">Ver Produtos Selecionados</a>
+                <p class="service-desc">Monte seu estúdio de criação de conteúdo com os melhores produtos selecionados
+                    por mim. Performance, estética e qualidade para quem quer começar a criar conteúdo ou trabalhar em
+                    alto nível.</p>
+                <a href="https://camilovolt.github.io/CamiloVolt/" target="_blank" class="btn btn-setup">Ver Produtos
+                    Selecionados</a>
             </div>
 
         </div>
@@ -1058,20 +1079,22 @@
     <section id="pricing" class="pricing">
         <h2 class="section-title">Preços</h2>
         <div class="pricing-grid">
-            
+
             <div class="pricing-card">
                 <h3 class="pricing-title">Site Básico</h3>
                 <div class="pricing-price">
                     <span class="pricing-currency">R$</span>997
                 </div>
-                <p class="pricing-desc">Ideal para quem quer marcar presença digital de forma rápida e profissional com um site moderno.</p>
+                <p class="pricing-desc">Ideal para quem quer marcar presença digital de forma rápida e profissional com
+                    um site moderno.</p>
                 <ul class="pricing-features">
                     <li><i class="fas fa-check"></i> Landing Page exclusiva</li>
                     <li><i class="fas fa-check"></i> Design responsivo (Mobile/PC)</li>
                     <li><i class="fas fa-check"></i> Botão WhatsApp flutuante</li>
                     <li><i class="fas fa-check"></i> Entrega em até 7 dias</li>
                 </ul>
-                <a href="https://wa.me/5511920075889?text=Olá,%20tenho%20interesse%20no%20plano%20Site%20Básico!" target="_blank" class="btn btn-pricing btn-pricing-outline">Escolher Plano</a>
+                <a href="https://wa.me/5511920075889?text=Olá,%20tenho%20interesse%20no%20plano%20Site%20Básico!"
+                    target="_blank" class="btn btn-pricing btn-pricing-outline">Escolher Plano</a>
             </div>
 
             <div class="pricing-card popular">
@@ -1080,14 +1103,16 @@
                 <div class="pricing-price">
                     <span class="pricing-currency">R$</span>2.497
                 </div>
-                <p class="pricing-desc">A solução definitiva com Site Profissional, Identidade Visual e um incrível Comercial com IA.</p>
+                <p class="pricing-desc">A solução definitiva com Site Profissional, Identidade Visual e um incrível
+                    Comercial com IA.</p>
                 <ul class="pricing-features">
                     <li><i class="fas fa-check"></i> Site Profissional Moderno</li>
                     <li><i class="fas fa-check"></i> Logo e Identidade Visual</li>
                     <li><i class="fas fa-check"></i> Vídeo Comercial com IA</li>
                     <li><i class="fas fa-check"></i> Suporte Prioritário VIP</li>
                 </ul>
-                <a href="https://wa.me/5511920075889?text=Olá,%20tenho%20interesse%20no%20Pacote%20Completo!" target="_blank" class="btn btn-primary btn-pricing">Escolher Pacote</a>
+                <a href="https://wa.me/5511920075889?text=Olá,%20tenho%20interesse%20no%20Pacote%20Completo!"
+                    target="_blank" class="btn btn-primary btn-pricing">Escolher Pacote</a>
             </div>
 
             <div class="pricing-card">
@@ -1095,14 +1120,16 @@
                 <div class="pricing-price">
                     <span class="pricing-currency">R$</span>597
                 </div>
-                <p class="pricing-desc">Criação de logotipo premium e elementos visuais para destacar sua marca no mercado.</p>
+                <p class="pricing-desc">Criação de logotipo premium e elementos visuais para destacar sua marca no
+                    mercado.</p>
                 <ul class="pricing-features">
                     <li><i class="fas fa-check"></i> Logotipo exclusivo</li>
                     <li><i class="fas fa-check"></i> Paleta de Cores e Tipografia</li>
                     <li><i class="fas fa-check"></i> Arquivos em Alta Resolução</li>
                     <li><i class="fas fa-check"></i> Aplicações em Mockups</li>
                 </ul>
-                <a href="https://wa.me/5511920075889?text=Olá,%20tenho%20interesse%20no%20plano%20Logo%20e%20Identidade!" target="_blank" class="btn btn-pricing btn-pricing-outline">Escolher Plano</a>
+                <a href="https://wa.me/5511920075889?text=Olá,%20tenho%20interesse%20no%20plano%20Logo%20e%20Identidade!"
+                    target="_blank" class="btn btn-pricing btn-pricing-outline">Escolher Plano</a>
             </div>
 
         </div>
@@ -1165,11 +1192,14 @@
             <!-- 3 cards -->
             <div class="testimonial-card">
                 <div class="stars">
-                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                        class="fas fa-star"></i><i class="fas fa-star"></i>
                 </div>
-                <p class="testimonial-text">"Trabalho impecável! O site superou nossas expectativas de conversão e velocidade. A integração com IA que o Eduardo propôs mudou o patamar do nosso negócio."</p>
+                <p class="testimonial-text">"Trabalho impecável! O site superou nossas expectativas de conversão e
+                    velocidade. A integração com IA que o Eduardo propôs mudou o patamar do nosso negócio."</p>
                 <div class="client-info">
-                    <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Carlos Mendes" class="client-avatar" style="object-fit: cover;">
+                    <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Carlos Mendes" class="client-avatar"
+                        style="object-fit: cover;">
                     <div>
                         <h4 class="client-name">Carlos Mendes</h4>
                         <span class="client-company">TechSolutions SA</span>
@@ -1178,11 +1208,14 @@
             </div>
             <div class="testimonial-card">
                 <div class="stars">
-                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                        class="fas fa-star"></i><i class="fas fa-star"></i>
                 </div>
-                <p class="testimonial-text">"A logo desenvolvida conseguiu transmitir toda a essência da nossa nova marca. Profissional super criativo, atencioso e o comercial ficou de cair o queixo!"</p>
+                <p class="testimonial-text">"A logo desenvolvida conseguiu transmitir toda a essência da nossa nova
+                    marca. Profissional super criativo, atencioso e o comercial ficou de cair o queixo!"</p>
                 <div class="client-info">
-                    <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Ana Ribeiro" class="client-avatar" style="object-fit: cover;">
+                    <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Ana Ribeiro" class="client-avatar"
+                        style="object-fit: cover;">
                     <div>
                         <h4 class="client-name">Ana Ribeiro</h4>
                         <span class="client-company">Creative Agency</span>
@@ -1191,11 +1224,14 @@
             </div>
             <div class="testimonial-card">
                 <div class="stars">
-                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                        class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
                 </div>
-                <p class="testimonial-text">"Incrível o que um setup estruturado com IA pode fazer. Mudamos toda dinâmica do escritório. Reduzimos tempo e mantivemos o padrão premium!"</p>
+                <p class="testimonial-text">"Incrível o que um setup estruturado com IA pode fazer. Mudamos toda
+                    dinâmica do escritório. Reduzimos tempo e mantivemos o padrão premium!"</p>
                 <div class="client-info">
-                    <img src="https://randomuser.me/api/portraits/men/46.jpg" alt="Fernando Silva" class="client-avatar" style="object-fit: cover;">
+                    <img src="https://randomuser.me/api/portraits/men/46.jpg" alt="Fernando Silva" class="client-avatar"
+                        style="object-fit: cover;">
                     <div>
                         <h4 class="client-name">Fernando Silva</h4>
                         <span class="client-company">E-commerce Flash</span>
