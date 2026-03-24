@@ -443,6 +443,148 @@
             background-color: #fde047;
         }
 
+        /* Pricing Section */
+        .pricing {
+            padding: 100px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+            align-items: center;
+        }
+
+        .pricing-card {
+            background-color: var(--bg-card);
+            border-radius: 20px;
+            padding: 40px 30px;
+            text-align: center;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        .pricing-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(37, 99, 235, 0.2);
+            border-color: rgba(37, 99, 235, 0.3);
+        }
+
+        .pricing-card.popular {
+            border: 2px solid var(--accent-yellow);
+            transform: scale(1.05);
+            box-shadow: 0 0 30px rgba(250, 204, 21, 0.15);
+            z-index: 10;
+            background: linear-gradient(to bottom, #111827, #0f172a);
+        }
+
+        .pricing-card.popular:hover {
+            transform: scale(1.05) translateY(-10px);
+            box-shadow: 0 15px 40px rgba(250, 204, 21, 0.3);
+        }
+
+        .popular-tag {
+            position: absolute;
+            top: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            background-color: var(--accent-yellow);
+            color: var(--bg-dark);
+            padding: 6px 20px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 800;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            box-shadow: 0 4px 10px rgba(250, 204, 21, 0.4);
+        }
+
+        .pricing-title {
+            font-size: 1.5rem;
+            color: var(--text-main);
+            margin-bottom: 20px;
+            font-weight: 600;
+        }
+
+        .pricing-price {
+            font-size: 3rem;
+            font-weight: 800;
+            color: var(--accent-yellow);
+            margin-bottom: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: baseline;
+        }
+
+        .pricing-currency {
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-right: 5px;
+            color: var(--text-main);
+        }
+
+        .pricing-desc {
+            color: var(--text-muted);
+            margin-bottom: 30px;
+            font-size: 1rem;
+            min-height: 50px;
+            line-height: 1.5;
+        }
+
+        .pricing-features {
+            list-style: none;
+            margin-bottom: 30px;
+            text-align: left;
+        }
+
+        .pricing-features li {
+            margin-bottom: 12px;
+            color: var(--text-main);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .pricing-features li i {
+            color: var(--primary-blue);
+        }
+
+        .pricing-card.popular .pricing-features li i {
+            color: var(--accent-yellow);
+        }
+
+        .btn-pricing {
+            width: 100%;
+            padding: 15px 0;
+            justify-content: center;
+        }
+
+        .btn-pricing-outline {
+            background: transparent;
+            color: var(--text-main);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            transition: all 0.3s;
+        }
+
+        .btn-pricing-outline:hover {
+            border-color: var(--primary-blue);
+            background: rgba(37, 99, 235, 0.1);
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(37, 99, 235, 0.2);
+        }
+
+        @media (max-width: 992px) {
+            .pricing-card.popular {
+                transform: scale(1);
+            }
+            .pricing-card.popular:hover {
+                transform: translateY(-10px);
+            }
+        }
+
         /* Portfolio Section */
         .portfolio {
             padding: 100px 20px;
@@ -797,6 +939,7 @@
                 <li><a href="#home">Início</a></li>
                 <li><a href="#about">Sobre</a></li>
                 <li><a href="#services">Serviços</a></li>
+                <li><a href="#pricing">Preços</a></li>
                 <li><a href="#portfolio">Portfólio</a></li>
                 <li><a href="#testimonials">Depoimentos</a></li>
                 <li><a href="#contact">Contato</a></li>
@@ -889,6 +1032,60 @@
                 <h3 class="service-title">Setup Gamer & Workstation</h3>
                 <p class="service-desc">Monte seu estúdio de criação de conteúdo com os melhores produtos selecionados por mim. Performance, estética e qualidade para quem quer começar a criar conteúdo ou trabalhar em alto nível.</p>
                 <a href="https://camilovolt.github.io/CamiloVolt/" target="_blank" class="btn btn-setup">Ver Produtos Selecionados</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing">
+        <h2 class="section-title">Preços</h2>
+        <div class="pricing-grid">
+            
+            <div class="pricing-card">
+                <h3 class="pricing-title">Site Básico</h3>
+                <div class="pricing-price">
+                    <span class="pricing-currency">R$</span>997
+                </div>
+                <p class="pricing-desc">Ideal para quem quer marcar presença digital de forma rápida e profissional com um site moderno.</p>
+                <ul class="pricing-features">
+                    <li><i class="fas fa-check"></i> Landing Page exclusiva</li>
+                    <li><i class="fas fa-check"></i> Design responsivo (Mobile/PC)</li>
+                    <li><i class="fas fa-check"></i> Botão WhatsApp flutuante</li>
+                    <li><i class="fas fa-check"></i> Entrega em até 7 dias</li>
+                </ul>
+                <a href="https://wa.me/5511920075889?text=Olá,%20tenho%20interesse%20no%20plano%20Site%20Básico!" target="_blank" class="btn btn-pricing btn-pricing-outline">Escolher Plano</a>
+            </div>
+
+            <div class="pricing-card popular">
+                <div class="popular-tag">Mais Popular</div>
+                <h3 class="pricing-title">Pacote Completo</h3>
+                <div class="pricing-price">
+                    <span class="pricing-currency">R$</span>2.497
+                </div>
+                <p class="pricing-desc">A solução definitiva com Site Profissional, Identidade Visual e um incrível Comercial com IA.</p>
+                <ul class="pricing-features">
+                    <li><i class="fas fa-check"></i> Site Profissional Moderno</li>
+                    <li><i class="fas fa-check"></i> Logo e Identidade Visual</li>
+                    <li><i class="fas fa-check"></i> Vídeo Comercial com IA</li>
+                    <li><i class="fas fa-check"></i> Suporte Prioritário VIP</li>
+                </ul>
+                <a href="https://wa.me/5511920075889?text=Olá,%20tenho%20interesse%20no%20Pacote%20Completo!" target="_blank" class="btn btn-primary btn-pricing">Escolher Pacote</a>
+            </div>
+
+            <div class="pricing-card">
+                <h3 class="pricing-title">Logo + Identidade Visual</h3>
+                <div class="pricing-price">
+                    <span class="pricing-currency">R$</span>597
+                </div>
+                <p class="pricing-desc">Criação de logotipo premium e elementos visuais para destacar sua marca no mercado.</p>
+                <ul class="pricing-features">
+                    <li><i class="fas fa-check"></i> Logotipo exclusivo</li>
+                    <li><i class="fas fa-check"></i> Paleta de Cores e Tipografia</li>
+                    <li><i class="fas fa-check"></i> Arquivos em Alta Resolução</li>
+                    <li><i class="fas fa-check"></i> Aplicações em Mockups</li>
+                </ul>
+                <a href="https://wa.me/5511920075889?text=Olá,%20tenho%20interesse%20no%20plano%20Logo%20e%20Identidade!" target="_blank" class="btn btn-pricing btn-pricing-outline">Escolher Plano</a>
             </div>
 
         </div>
